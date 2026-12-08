@@ -1,0 +1,22 @@
+/* Tailwind without preflight: the design system ships its own reset, ported unchanged from the approved prototype. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+/* Scan only src/ for class names, so the design prototype in ui/ and the docs don't add utilities. */
+@import "tailwindcss/utilities.css" layer(utilities) source("../");
+@import "../styles/design-system.css" layer(components);
+
+/* Brand colours as Tailwind utilities (text-gold-700, bg-navy-900 …), read from the design-system tokens. */
+@theme inline {
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-gold-700: var(--gold-700);
+  --color-gold-500: var(--gold-500);
+  --color-gold-300: var(--gold-300);
+  --color-ivory-50: var(--ivory-50);
+  --color-ivory-100: var(--ivory-100);
+  --color-stone-200: var(--stone-200);
+  --color-ink-900: var(--ink-900);
+  --color-ink-600: var(--ink-600);
+}
