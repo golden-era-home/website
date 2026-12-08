@@ -29,8 +29,8 @@ export const phones = [
 ] as const;
 
 export const emails = {
-  info: "info@goldenerahomes.ng",
-  sales: "sales@goldenerahomes.ng",
+  info: "info@goldenerahomeproperties.com",
+  sales: "sales@goldenerahomeproperties.com",
 } as const;
 
 export const hours = {

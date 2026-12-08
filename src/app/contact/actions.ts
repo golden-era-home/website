@@ -61,7 +61,7 @@ export async function requestInspection(_previous: BookingState, formData: FormD
   try {
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
-      from: process.env.BOOKING_FROM_EMAIL ?? "Golden Era Website <bookings@goldenerahomes.ng>",
+      from: process.env.BOOKING_FROM_EMAIL ?? "Golden Era Website <bookings@goldenerahomeproperties.com>",
       to: process.env.BOOKING_TO_EMAIL ?? emails.sales,
       replyTo: required.email,
       subject: `Inspection request: ${required.name} · ${enquiryLabel(required.interest)}`,
