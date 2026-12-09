@@ -104,8 +104,8 @@ export default function ContactPage({ searchParams }: { searchParams: SearchPara
               </span>
               <div>
                 <h3>Email</h3>
-                <a href={`mailto:${emails.info}`}>{emails.info}</a>
-                <a href={`mailto:${emails.sales}`}>{emails.sales}</a>
+                <a href={`mailto:${emails.primary}`}>{emails.primary}</a>
+                <a href={`mailto:${emails.secondary}`}>{emails.secondary}</a>
               </div>
             </div>
             <div className="info-card">

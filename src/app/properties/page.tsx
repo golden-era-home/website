@@ -239,7 +239,7 @@ export default function PropertiesPage() {
           </>
         }
         lead="Book an in-person inspection in Abuja, Lagos or Sagamu, or a virtual walkthrough from anywhere in the world."
-        contacts={["phone1", "sales"]}
+        contacts={["phone1", "email"]}
       />
     </>
   );

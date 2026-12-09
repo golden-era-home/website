@@ -346,7 +346,7 @@ export default function AboutPage() {
           </>
         }
         lead="Suite S04, Gouba Plaza, Utako District, Abuja. Open Monday to Friday 8:30 AM–5:30 PM, and Saturday 10:00 AM–3:00 PM."
-        contacts={["phone1", "info"]}
+        contacts={["phone1", "email"]}
       />
     </>
   );

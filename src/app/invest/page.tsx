@@ -243,7 +243,7 @@ export default function InvestPage() {
         }
         lead="Tell us your budget, preferred city and timeline. We'll set up a virtual inspection and walk you through title documentation."
         cta={{ href: "/contact?unit=virtual", label: "Book a virtual inspection" }}
-        contacts={["phone1", "sales"]}
+        contacts={["phone1", "email"]}
       />
     </>
   );

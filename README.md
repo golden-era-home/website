@@ -28,7 +28,7 @@ Other scripts:
 | `NEXT_PUBLIC_ALLOW_INDEXING` | No | Set to `true` on the live site only. Otherwise every page is `noindex` and `robots.txt` disallows crawling. |
 | `RESEND_API_KEY` | For the booking form | Sends inspection requests by email through [Resend](https://resend.com). |
 | `BOOKING_FROM_EMAIL` | With the key | Sender address on a domain verified in Resend. |
-| `BOOKING_TO_EMAIL` | No | Where requests go. Defaults to `sales@goldenerahomeproperties.com`. |
+| `BOOKING_TO_EMAIL` | No | Where requests go; separate several addresses with commas. Defaults to the two addresses in `src/content/site.ts`. |
 
 Without `RESEND_API_KEY`, the booking form logs requests to the server console in development. In production it tells visitors to call or email instead, so no request is silently lost.
 

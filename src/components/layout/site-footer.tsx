@@ -56,9 +56,9 @@ export function SiteFooter() {
             <li>
               <Icon name="mail" />
               <span>
-                <a href={`mailto:${emails.info}`}>{emails.info}</a>
+                <a href={`mailto:${emails.primary}`}>{emails.primary}</a>
                 <br />
-                <a href={`mailto:${emails.sales}`}>{emails.sales}</a>
+                <a href={`mailto:${emails.secondary}`}>{emails.secondary}</a>
               </span>
             </li>
             <li>

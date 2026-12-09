@@ -81,7 +81,7 @@ export default function ProjectsPage() {
           </>
         }
         lead="Saturday inspections run 10:00 AM–3:00 PM across Abuja, Lagos and Sagamu. From abroad, book a live virtual walkthrough."
-        contacts={["phone2", "sales"]}
+        contacts={["phone2", "email"]}
       />
     </>
   );

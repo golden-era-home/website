@@ -10,11 +10,17 @@ const SENT: BookingState = { status: "success", message: "Thank you. Your inspec
 
 const UNAVAILABLE: BookingState = {
   status: "error",
-  message: `We couldn't send your request just now. Please call ${phones[0].display} or email ${emails.sales}, and we'll book your inspection directly.`,
+  message: `We couldn't send your request just now. Please call ${phones[0].display} or email ${emails.primary}, and we'll book your inspection directly.`,
 };
 
 const escapeHtml = (value: string) =>
   value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+/** BOOKING_TO_EMAIL may list several addresses separated by commas; by default requests go to both site addresses. */
+function recipients(): string[] {
+  const configured = (process.env.BOOKING_TO_EMAIL ?? "").split(",").map((address) => address.trim()).filter(Boolean);
+  return configured.length > 0 ? configured : [emails.primary, emails.secondary];
+}
 
 /** Server Action behind the booking form. Validates again on the server and emails the sales team. */
 export async function requestInspection(_previous: BookingState, formData: FormData): Promise<BookingState> {
@@ -62,7 +68,7 @@ export async function requestInspection(_previous: BookingState, formData: FormD
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: process.env.BOOKING_FROM_EMAIL ?? "Golden Era Website <bookings@goldenerahomeproperties.com>",
-      to: process.env.BOOKING_TO_EMAIL ?? emails.sales,
+      to: recipients(),
       replyTo: required.email,
       subject: `Inspection request: ${required.name} · ${enquiryLabel(required.interest)}`,
       text: rows.map(([label, value]) => `${label}: ${value}`).join("\n"),

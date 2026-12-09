@@ -5,13 +5,12 @@ import { emails, phones } from "@/content/site";
 
 import { Icon } from "./icon";
 
-type ContactKey = "phone1" | "phone2" | "sales" | "info";
+type ContactKey = "phone1" | "phone2" | "email";
 
 const CONTACTS: Record<ContactKey, { href: string; label: string; icon: "phone" | "mail" }> = {
   phone1: { href: phones[0].href, label: phones[0].display, icon: "phone" },
   phone2: { href: phones[1].href, label: phones[1].display, icon: "phone" },
-  sales: { href: `mailto:${emails.sales}`, label: emails.sales, icon: "mail" },
-  info: { href: `mailto:${emails.info}`, label: emails.info, icon: "mail" },
+  email: { href: `mailto:${emails.primary}`, label: emails.primary, icon: "mail" },
 };
 
 type InspectionCtaProps = {

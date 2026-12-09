@@ -425,7 +425,7 @@ export default function HomePage() {
           </>
         }
         lead="Inspections run Monday to Friday, 8:30 AM–5:30 PM, and Saturdays 10:00 AM–3:00 PM across Abuja, Lagos and Sagamu. Abroad? We'll walk you through virtually."
-        contacts={["phone1", "phone2", "sales"]}
+        contacts={["phone1", "phone2", "email"]}
       />
     </>
   );

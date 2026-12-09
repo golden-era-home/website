@@ -63,7 +63,7 @@ const organisation = {
   description,
   foundingDate: String(company.founded),
   telephone: phones.map((phone) => phone.e164),
-  email: [emails.info, emails.sales],
+  email: [emails.primary, emails.secondary],
   address: {
     "@type": "PostalAddress",
     streetAddress: address.suite,

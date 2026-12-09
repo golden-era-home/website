@@ -77,7 +77,7 @@
         <span>${icon("calendar")} Site inspections across Abuja · Lagos · Sagamu, Mon–Fri 8:30–5:30, Sat 10:00–3:00</span>
         <div class="utility-bar__group">
           <a href="tel:+2347032351731">${icon("phone")} +234 703 235 1731</a>
-          <a href="mailto:info@goldenerahomeproperties.com">${icon("mail")} info@goldenerahomeproperties.com</a>
+          <a href="mailto:goldenerahomeandpropertiesltd@gmail.com">${icon("mail")} goldenerahomeandpropertiesltd@gmail.com</a>
         </div>
       </div>
     </div>
@@ -108,7 +108,7 @@
       <a class="btn btn--gold" href="contact.html">Book an inspection ${icon("arrow-right")}</a>
       <a href="tel:+2347032351731">${icon("phone")} +234 703 235 1731</a>
       <a href="tel:+2347011144101">${icon("phone")} +234 701 114 4101</a>
-      <a href="mailto:info@goldenerahomeproperties.com">${icon("mail")} info@goldenerahomeproperties.com</a>
+      <a href="mailto:goldenerahomeandpropertiesltd@gmail.com">${icon("mail")} goldenerahomeandpropertiesltd@gmail.com</a>
     </div>
   </div>`;
 
@@ -142,7 +142,7 @@
         <ul class="footer-contact">
           <li>${icon("pin")}<span>Suite S04, Gouba Plaza, Utako District, Abuja, FCT</span></li>
           <li>${icon("phone")}<span><a href="tel:+2347032351731">+234 703 235 1731</a><br><a href="tel:+2347011144101">+234 701 114 4101</a></span></li>
-          <li>${icon("mail")}<span><a href="mailto:info@goldenerahomeproperties.com">info@goldenerahomeproperties.com</a><br><a href="mailto:sales@goldenerahomeproperties.com">sales@goldenerahomeproperties.com</a></span></li>
+          <li>${icon("mail")}<span><a href="mailto:goldenerahomeandpropertiesltd@gmail.com">goldenerahomeandpropertiesltd@gmail.com</a><br><a href="mailto:Seidu4yunusa@gmail.com">Seidu4yunusa@gmail.com</a></span></li>
           <li>${icon("clock")}<span>Mon–Fri 8:30 AM–5:30 PM<br>Sat 10:00 AM–3:00 PM</span></li>
         </ul>
       </div>

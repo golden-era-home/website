@@ -65,8 +65,8 @@ export function SiteHeader() {
               <a href={phones[0].href}>
                 <Icon name="phone" /> {phones[0].display}
               </a>
-              <a href={`mailto:${emails.info}`}>
-                <Icon name="mail" /> {emails.info}
+              <a href={`mailto:${emails.primary}`}>
+                <Icon name="mail" /> {emails.primary}
               </a>
             </div>
           </div>
@@ -141,8 +141,8 @@ export function SiteHeader() {
               <Icon name="phone" /> {phone.display}
             </a>
           ))}
-          <a href={`mailto:${emails.info}`}>
-            <Icon name="mail" /> {emails.info}
+          <a href={`mailto:${emails.primary}`}>
+            <Icon name="mail" /> {emails.primary}
           </a>
         </div>
       </div>
