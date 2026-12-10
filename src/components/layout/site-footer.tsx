@@ -4,7 +4,7 @@ import Link from "next/link";
 
 import logo from "@/assets/brand/logo-full-color.png";
 import { Icon } from "@/components/ui/icon";
-import { address, company, emails, phones } from "@/content/site";
+import { address, company, emails, lagosOffice, phones } from "@/content/site";
 
 async function CopyrightYear() {
   "use cache";
@@ -39,11 +39,15 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h2>Head office</h2>
+          <h2>Our offices</h2>
           <ul className="footer-contact">
             <li>
               <Icon name="pin" />
-              <span>{address.oneLine}</span>
+              <span>Head office: {address.oneLine}</span>
+            </li>
+            <li>
+              <Icon name="pin" />
+              <span>Lagos office: {lagosOffice.oneLine}</span>
             </li>
             <li>
               <Icon name="phone" />
@@ -78,7 +82,7 @@ export function SiteFooter() {
             © <CopyrightYear /> {company.legalName}. All rights reserved.
           </span>
           <span>
-            Registered with the Corporate Affairs Commission, {company.founded} · RC No. {company.rcNumber ?? "pending"}
+            Registered with the Corporate Affairs Commission, {company.founded} · RC No. {company.rcNumber}
           </span>
         </div>
       </div>

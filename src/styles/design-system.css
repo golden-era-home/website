@@ -230,7 +230,7 @@ p:last-child { margin-bottom: 0; }
 /* Visible at once on open (so focus can move into it), hidden only after the fade-out on close. */
 .drawer.is-open { opacity: 1; visibility: visible; transition: opacity .35s var(--ease), visibility 0s; }
 .drawer__top { display: flex; justify-content: space-between; align-items: center; }
-.drawer__top img { height: 52px; }
+.drawer__top img { height: 52px; width: auto; }
 .drawer nav { margin-top: 48px; display: flex; flex-direction: column; }
 .drawer nav a { font: 500 40px/1.1 var(--font-display); padding: 12px 0; border-bottom: 1px solid var(--line-dark); display: flex; justify-content: space-between; align-items: center; }
 .drawer nav a[aria-current="page"] { color: var(--gold-300); }

@@ -14,6 +14,9 @@ import dw4 from "@/assets/projects/dawaki-news-engineering/site-04.jpg";
 import dw5 from "@/assets/projects/dawaki-news-engineering/site-05.jpg";
 import dw6 from "@/assets/projects/dawaki-news-engineering/site-06.jpg";
 import dw7 from "@/assets/projects/dawaki-news-engineering/site-07.jpg";
+import dw8 from "@/assets/projects/dawaki-news-engineering/site-08.jpg";
+import dw9 from "@/assets/projects/dawaki-news-engineering/site-09.jpg";
+import dw10 from "@/assets/projects/dawaki-news-engineering/site-10.jpg";
 import sg1 from "@/assets/projects/sagamu-ayetoro/site-01.jpg";
 import sg2 from "@/assets/projects/sagamu-ayetoro/site-02.jpg";
 import sg3 from "@/assets/projects/sagamu-ayetoro/site-03.jpg";
@@ -22,6 +25,14 @@ import sg5 from "@/assets/projects/sagamu-ayetoro/site-05.jpg";
 import sg6 from "@/assets/projects/sagamu-ayetoro/site-06.jpg";
 import sg7 from "@/assets/projects/sagamu-ayetoro/site-07.jpg";
 import sg8 from "@/assets/projects/sagamu-ayetoro/site-08.jpg";
+import sg9 from "@/assets/projects/sagamu-ayetoro/site-09.jpg";
+import sg10 from "@/assets/projects/sagamu-ayetoro/site-10.jpg";
+import sg11 from "@/assets/projects/sagamu-ayetoro/site-11.jpg";
+import sg12 from "@/assets/projects/sagamu-ayetoro/site-12.jpg";
+import sg13 from "@/assets/projects/sagamu-ayetoro/site-13.jpg";
+import sg14 from "@/assets/projects/sagamu-ayetoro/site-14.jpg";
+import sg15 from "@/assets/projects/sagamu-ayetoro/site-15.jpg";
+import sg16 from "@/assets/projects/sagamu-ayetoro/site-16.jpg";
 
 /** Every image is labelled as a render or a site photo, never passed off as a finished build. */
 export type GalleryItem = {
@@ -54,7 +65,7 @@ const render = (image: StaticImageData, label: string, alt: string, size?: Galle
   size,
 });
 
-const dawaki = (image: StaticImageData, alt: string, size: GalleryItem["size"] = "tall", objectPosition?: string): GalleryItem => ({
+const dawaki = (image: StaticImageData, alt: string, size?: GalleryItem["size"], objectPosition?: string): GalleryItem => ({
   image,
   alt,
   caption: "Dawaki site, Abuja · Site photo",
@@ -111,23 +122,26 @@ export const projects: Project[] = [
       { term: "Status", detail: "Site development" },
       { term: "Hub", detail: "Abuja, FCT" },
       { term: "Title", detail: "FCDA/AGIS due diligence" },
-      { term: "Imagery", detail: "7 site photographs" },
+      { term: "Imagery", detail: "10 site photographs" },
     ],
-    // site-03 and site-05 are near-duplicates in the source PDF, so they are kept apart.
     gallery: [
       dawaki(dw2, "Site photo: green hillside land with a multi-storey building beyond, Dawaki", "big", "50% 60%"),
-      dawaki(dw1, "Site photo: block wall and cleared ground with buildings in the distance"),
-      dawaki(dw4, "Site photo: a team member standing on site with neighbouring houses behind"),
-      dawaki(dw3, "Site photo: gravel stockpiles beside a rock face"),
-      dawaki(dw6, "Site photo: cleared ground at the foot of a rock face"),
-      dawaki(dw7, "Site photo: green open land below a rocky ridge"),
-      dawaki(dw5, "Site photo: gravel stockpiles and green land under an overcast sky"),
+      dawaki(dw1, "Site photo: block wall and cleared ground with buildings in the distance", "tall"),
+      dawaki(dw4, "Site photo: a team member standing on site with neighbouring houses behind", "tall"),
+      dawaki(dw10, "Site photo: concrete columns rising from a new foundation slab", "tall"),
+      dawaki(dw6, "Site photo: cleared ground at the foot of a rock face", "tall"),
+      dawaki(dw8, "Site photo: a team member beside a bulldozer on the earthworks", "tall"),
+      dawaki(dw7, "Site photo: green open land below a rocky ridge", "tall"),
+      // A full last row: one wide and two single cells.
+      dawaki(dw3, "Site photo: gravel stockpiles beside a rock face", "wide", "50% 70%"),
+      dawaki(dw5, "Site photo: open ground with stone heaps below a rocky hillside", undefined, "50% 65%"),
+      dawaki(dw9, "Site photo: green land at the foot of a tall rock face", undefined, "50% 55%"),
     ],
     tile: {
       title: "Dawaki · News Engineering",
       image: dw2,
       status: "Site development",
-      detail: "7 site photos",
+      detail: "10 site photos",
       location: "Dawaki, Abuja",
     },
   },
@@ -141,7 +155,7 @@ export const projects: Project[] = [
       { term: "Status", detail: "Site development" },
       { term: "Hub", detail: "Sagamu, Ogun State" },
       { term: "Title", detail: "Ogun Bureau of Lands & Survey" },
-      { term: "Imagery", detail: "8 site photographs" },
+      { term: "Imagery", detail: "16 site photographs" },
     ],
     gallery: [
       sagamu(sg5, "Site photo: tipper truck inside a warehouse under redevelopment, Sagamu", "big"),
@@ -152,12 +166,20 @@ export const projects: Project[] = [
       sagamu(sg7, "Site photo: warehouse buildings across a cleared compound", "wide"),
       sagamu(sg1, "Site photo: drainage works beside a warehouse wall"),
       sagamu(sg8, "Site photo: dismantled roofing sheets beside a warehouse"),
+      sagamu(sg10, "Site photo: crew stacking removed roofing sheets in the yard", "tall"),
+      sagamu(sg9, "Site photo: debris waiting for clearance inside a warehouse bay"),
+      sagamu(sg11, "Site photo: workers clearing a paved yard with a tipper truck behind", "wide"),
+      sagamu(sg12, "Site photo: long paved access lane along the perimeter wall", "tall"),
+      sagamu(sg13, "Site photo: open compound with a two-storey block beyond"),
+      sagamu(sg14, "Site photo: wide paved yard facing the main warehouse"),
+      sagamu(sg15, "Site photo: warehouse and office block across the paved yard", "wide"),
+      sagamu(sg16, "Site photo: main warehouse seen from the edge of the compound"),
     ],
     tile: {
       title: "Sagamu · Ayetoro Bus Stop",
       image: sg5,
       status: "Site development",
-      detail: "8 site photos",
+      detail: "16 site photos",
       location: "Lagos–Ibadan Expressway, Ogun State",
     },
   },

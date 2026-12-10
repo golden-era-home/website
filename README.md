@@ -58,8 +58,8 @@ These come from the company profile and are shown honestly on the site until the
 
 - Size of the 4-bedroom fully detached duplex (the flyer says "50 sqm"), shown as "Size TBC".
 - Whether listed prices cover the plot or the finished home.
-- Production domain, CAC RC number (shown as "pending"), project statuses, the founder's preferred name form, WhatsApp availability and social media handles.
-- Original high-resolution photos to replace the crops from the PDF.
+- Project statuses, the founder's preferred name form, WhatsApp availability and social media handles.
+- Whether the two extra Abuja renders (not tied to a house type) belong in the Verizon Court gallery.
 
 ## Deploying
 

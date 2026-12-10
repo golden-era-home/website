@@ -5,7 +5,7 @@ import { BookingForm } from "@/components/sections/booking-form";
 import { Icon } from "@/components/ui/icon";
 import { PageHero } from "@/components/ui/page-hero";
 import { enquiryValues } from "@/content/properties";
-import { address, emails, hours, phones } from "@/content/site";
+import { address, emails, hours, lagosOffice, phones } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Contact & site inspections",
@@ -82,6 +82,19 @@ export default function ContactPage({ searchParams }: { searchParams: SearchPara
                   {address.suite}
                   <br />
                   {address.district}, {address.city}, {address.region}
+                </p>
+              </div>
+            </div>
+            <div className="info-card">
+              <span className="feature__icon">
+                <Icon name="pin" />
+              </span>
+              <div>
+                <h3>Lagos office</h3>
+                <p>
+                  {lagosOffice.street}
+                  <br />
+                  {lagosOffice.locality}, {lagosOffice.region}
                 </p>
               </div>
             </div>

@@ -1,5 +1,6 @@
 # Client source material stays local: the PDF and the extracted notes include private contact details.
 docs/
+chat/
 
 # dependencies
 /node_modules

@@ -7,8 +7,8 @@ export const company = {
   legalName: "Golden Era Homes and Properties Limited",
   name: "Golden Era Homes and Properties",
   founded: 2023,
-  /** CAC RC number: not yet supplied (open question Q9). */
-  rcNumber: null as string | null,
+  /** CAC registration number. */
+  rcNumber: "7004949",
   tagline:
     "Smart, title-verified homes and serviced plots across Abuja, Lagos and Sagamu, built to the Golden Era Construction Pledge.",
 } as const;
@@ -21,6 +21,13 @@ export const address = {
   country: "NG",
   oneLine: "Suite S04, Gouba Plaza, Utako District, Abuja, FCT",
   mapsQuery: "Gouba Plaza, Utako, Abuja",
+} as const;
+
+export const lagosOffice = {
+  street: "Plot C56A, Amuwo Odofin Industrial Complex",
+  locality: "Amuwo Odofin LGA",
+  region: "Lagos",
+  oneLine: "Plot C56A, Amuwo Odofin Industrial Complex, Amuwo Odofin LGA, Lagos",
 } as const;
 
 export const phones = [
